@@ -1,0 +1,18 @@
+/* src/ParallaxImage.css */
+.parallax-image-container {
+    /* This is crucial for positioning it independently of other content */
+    position: relative;
+
+    /* A negative z-index places it behind the main content */
+    z-index: -1;
+
+    /* This is a hint for the browser to optimize the transform animation */
+    will-change: transform;
+}
+
+.parallax-image-container img {
+    /* Ensures the image fills its container */
+    width: 100%;
+    height: auto;
+    display: block;
+}
